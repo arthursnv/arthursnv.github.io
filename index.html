@@ -125,15 +125,15 @@
     <div class="header-inner">
       <div class="avatar">AN</div>
       <div class="header-info">
-        <h1>Arthur Nguyen</h1>
-        <div class="title">QA/QC Engineer | Automation Testing Specialist</div>
+        <h1>Anh Nguyen</h1>
+        <div class="title">QA/QC Engineer | Automation &amp; Performance Testing</div>
         <div class="contact-links">
           <a href="mailto:arthursnv68@gmail.com">📧 arthursnv68@gmail.com</a>
           <a href="tel:0986389267">📞 0986 389 267</a>
           <a href="https://www.linkedin.com/in/arthursnv/" target="_blank">🔗 linkedin.com/in/arthursnv</a>
           <span style="color:var(--gray-400);font-size:0.85rem;">📍 Hà Nội, Việt Nam</span>
         </div>
-        <div class="badge-ai">🤖 AI-Powered QE | GitHub Copilot · AI Agents | ~30% Productivity Gain</div>
+        <div class="badge-ai">🤖 AI-Powered QE | AI Agents · Performance Testing</div>
       </div>
     </div>
   </div>
@@ -162,19 +162,51 @@
         <section id="summary">
           <h2><span class="icon">👤</span> Tóm tắt</h2>
           <p class="summary-text">
-            QA/QC Engineer với <strong>10+ năm kinh nghiệm</strong> trong automation testing, API testing,
-            và platform quality assurance trên nhiều domain: <strong>Banking/Fintech, eCommerce,</strong>
-            và <strong>Game Publishing</strong>. Có kinh nghiệm thực tế kiểm thử authentication flows,
-            payment integration, billing systems, và role-based access control. Thành thạo xây dựng
-            automation framework từ đầu (Karate, Playwright, Selenium), tích hợp CI/CD pipeline, và phối hợp cross-functional với
-            PO/BA, Backend, DevOps, Security teams. Áp dụng BDD, Page Object Model, và
-            <strong>AI tools (GitHub Copilot, AI Agents)</strong> để tối ưu quy trình kiểm thử — giúp tăng <strong>~30% productivity</strong> cho team.
+            QA/QC Engineer với <strong>10+ năm kinh nghiệm QA</strong>, trong đó khoảng <strong>8 năm automation testing</strong>,
+            cùng API testing và platform quality assurance trên nhiều domain: <strong>Banking/Fintech, eCommerce,</strong>
+            và <strong>Game Publishing</strong>. Hiện đảm nhận <strong>performance testing</strong> cho các luồng ví điện tử
+            và cổng thanh toán tại VinSmart Future. Kiểm thử <strong>microservices / RESTful API</strong> với
+            <strong>OAuth2/JWT</strong>, RBAC, payment gateway integration và billing. Thiết kế automation framework từ đầu
+            cho tầng API (<strong>Karate, RestAssured</strong>) và UI (<strong>Playwright, Selenium WebDriver</strong>) theo BDD
+            và Page Object Model; tích hợp vào <strong>GitLab CI / Jenkins</strong> cùng Docker, có quality gate trước release.
+            Ứng dụng <strong>AI và AI Agents</strong> vào quy trình kiểm thử, giúp <strong>cải thiện rõ rệt năng suất</strong> của team.
           </p>
         </section>
 
         <!-- Experience -->
         <section id="experience">
           <h2><span class="icon">💼</span> Kinh nghiệm làm việc</h2>
+
+          <!-- VinSmart Future -->
+          <div class="exp-item">
+            <div class="exp-header">
+              <div>
+                <div class="exp-company">VinSmart Future</div>
+                <div class="exp-role">IT Quality Engineering</div>
+              </div>
+            </div>
+            <div class="exp-meta">
+              <span class="tag tag-current">🟢 Hiện tại</span>
+              <span class="tag tag-date">📅 Sep 2026 – Present</span>
+              <span class="tag tag-domain">💳 E-Wallet &amp; Payment Gateway</span>
+              <span class="tag tag-team">Full-time</span>
+            </div>
+            <ul class="exp-list">
+              <li>Thực hiện và review <strong>performance test</strong> (Load, Peak, Stress, Soak) cho hơn 10 luồng và hệ thống ví điện tử, cổng thanh toán; báo cáo kết luận <strong>GO / NO-GO</strong> trước release</li>
+              <li>Phạm vi gồm thanh toán QR, thẻ quốc tế, core wallet, chuyển tiền P2P, với mức tải đến <strong>5.000 CCU</strong></li>
+              <li>Chạy tải bằng <strong>JMeter</strong> qua S3 và Argo trên môi trường QC/UAT; chấm lại kết quả từ JTL, đọc mã lỗi nghiệp vụ và đối soát trạng thái giao dịch</li>
+              <li>Kiểm thử manual ứng dụng hỗ trợ tài xế và cổng thanh toán (thẻ quốc tế MPGS, Admin Portal Maker/Checker với phân quyền 3 vai trò), đối chiếu app với database để tách lỗi hệ thống khỏi lỗi dữ liệu test</li>
+              <li>Bước đầu xây dựng automation với <strong>Playwright</strong> cho luồng thẻ quốc tế và thử nghiệm <strong>Mobilewright</strong> trên BrowserStack</li>
+              <li>Dùng nhiều <strong>AI agent</strong> để soạn script, đối chiếu dữ liệu và làm báo cáo</li>
+            </ul>
+            <div class="tech-tags">
+              <span class="tech-tag">JMeter</span><span class="tech-tag">Argo</span>
+              <span class="tech-tag">S3</span><span class="tech-tag">Playwright</span>
+              <span class="tech-tag">TypeScript</span><span class="tech-tag">Mobilewright</span>
+              <span class="tech-tag">BrowserStack</span><span class="tech-tag">Confluence</span>
+              <span class="tech-tag">AI Agents</span>
+            </div>
+          </div>
 
           <!-- Techcombank -->
           <div class="exp-item">
@@ -185,8 +217,7 @@
               </div>
             </div>
             <div class="exp-meta">
-              <span class="tag tag-current">🟢 Hiện tại</span>
-              <span class="tag tag-date">📅 Aug 2022 – Present</span>
+              <span class="tag tag-date">📅 Aug 2022 – Sep 2026</span>
               <span class="tag tag-domain">🏦 Banking & Financial Services</span>
               <span class="tag tag-team">Full-time</span>
             </div>
@@ -201,15 +232,17 @@
               <li>Xây dựng test strategy cho hệ thống AI: kiểm tra tính chính xác của output theo yêu cầu nghiệp vụ</li>
             </ul>
             <ul class="exp-list achievements">
-              <li>Tăng <strong>~30%</strong> productivity của team nhờ tích hợp AI tools vào quy trình QA</li>
-              <li>Giảm <strong>~60%</strong> thời gian tra cứu tài liệu & yêu cầu nghiệp vụ</li>
-              <li>Giảm <strong>~60%</strong> thời gian kiểm tra tuân thủ quy trình</li>
-              <li>Giảm <strong>~50%</strong> re-work errors</li>
+              <li><strong>Nâng cao năng suất</strong> của team nhờ tích hợp AI tools vào quy trình QA</li>
+              <li><strong>Rút ngắn đáng kể</strong> thời gian tra cứu tài liệu & yêu cầu nghiệp vụ</li>
+              <li><strong>Rút ngắn đáng kể</strong> thời gian kiểm tra tuân thủ quy trình</li>
+              <li><strong>Giảm rõ rệt</strong> re-work errors</li>
             </ul>
             <div class="tech-tags">
-              <span class="tech-tag">Karate</span><span class="tech-tag">Playwright</span>
-              <span class="tech-tag">GitLab CI</span><span class="tech-tag">BDD</span>
-              <span class="tech-tag">Java</span><span class="tech-tag">Oracle ERP</span>
+              <span class="tech-tag">Karate</span><span class="tech-tag">RestAssured</span>
+              <span class="tech-tag">Playwright</span><span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">TestNG</span><span class="tech-tag">GitLab CI</span>
+              <span class="tech-tag">Docker</span><span class="tech-tag">Java</span>
+              <span class="tech-tag">Python</span><span class="tech-tag">Oracle ERP</span>
               <span class="tech-tag">Jira</span><span class="tech-tag">Confluence</span>
             </div>
           </div>
@@ -228,15 +261,16 @@
               <span class="tag tag-team">Full-time | Team: 15 | QA: 7</span>
             </div>
             <ul class="exp-list">
-              <li>Quản lý và dẫn dắt team <strong>7 QE engineers</strong>, đảm bảo automation coverage đạt trung bình <strong>80%</strong> trên toàn platform</li>
-              <li>Kiểm thử platform eCommerce bao gồm analytics, sales channels, <strong>balance, và billing</strong></li>
-              <li>Xây dựng automation test framework sử dụng Cucumber Selenium, Postman, SoapUI</li>
-              <li>Lập kế hoạch, ước lượng, và điều phối test activities cho toàn team</li>
-              <li>Config CI/CD pipeline (Jenkins), training testers về automation testing và tools</li>
+              <li>Quản lý và dẫn dắt team <strong>7 QA engineers</strong>, đảm bảo automation coverage đạt trung bình <strong>80%</strong> trên toàn platform</li>
+              <li>Kiểm thử platform eCommerce: analytics, sales channels, <strong>balance, và billing</strong></li>
+              <li>Xây dựng automation framework: Selenium WebDriver, RestAssured, TestNG</li>
+              <li>Config CI/CD pipeline, tối ưu thời gian chạy test; training testers về automation và best practices</li>
             </ul>
             <div class="tech-tags">
-              <span class="tech-tag">Cucumber Selenium</span><span class="tech-tag">Postman</span>
+              <span class="tech-tag">Selenium WebDriver</span><span class="tech-tag">RestAssured</span>
+              <span class="tech-tag">TestNG</span><span class="tech-tag">Postman</span>
               <span class="tech-tag">SoapUI</span><span class="tech-tag">Jenkins</span>
+              <span class="tech-tag">Docker</span><span class="tech-tag">Java</span>
               <span class="tech-tag">MySQL</span><span class="tech-tag">PostgreSQL</span>
             </div>
           </div>
@@ -256,14 +290,16 @@
             </div>
             <ul class="exp-list">
               <li>Kiểm thử <strong>payment services, giftcodes, và reporting systems</strong> cho nền tảng game publishing hàng đầu Việt Nam</li>
-              <li>Automated <strong>payment redirect flows</strong> — đảm bảo tính chính xác và ổn định của toàn bộ luồng thanh toán từ game client đến payment gateway</li>
-              <li>Xây dựng automation framework với Cucumber Selenium, Postman, SoapUI</li>
-              <li>Config CI/CD, training testers, sử dụng MySQL/PostgreSQL cho database testing</li>
+              <li>Tự động hóa <strong>luồng thanh toán</strong> — đảm bảo tính chính xác từ game client đến payment gateway</li>
+              <li>Kiểm thử authentication flows, API integration, và payment gateway security</li>
+              <li>Xây dựng automation framework: Selenium WebDriver, RestAssured, TestNG; Config CI/CD (Jenkins)</li>
             </ul>
             <div class="tech-tags">
-              <span class="tech-tag">Cucumber Selenium</span><span class="tech-tag">Postman</span>
-              <span class="tech-tag">SoapUI</span><span class="tech-tag">MySQL</span>
-              <span class="tech-tag">PostgreSQL</span><span class="tech-tag">Jenkins</span>
+              <span class="tech-tag">Selenium WebDriver</span><span class="tech-tag">RestAssured</span>
+              <span class="tech-tag">TestNG</span><span class="tech-tag">Postman</span>
+              <span class="tech-tag">SoapUI</span><span class="tech-tag">Python</span>
+              <span class="tech-tag">Jenkins</span><span class="tech-tag">Java</span>
+              <span class="tech-tag">MySQL</span><span class="tech-tag">PostgreSQL</span>
             </div>
           </div>
 
@@ -281,9 +317,8 @@
               <span class="tag tag-team">Full-time | Team: 8</span>
             </div>
             <ul class="exp-list">
-              <li>Thiết kế và cải thiện quality standards cho sản phẩm game</li>
-              <li>Training, coaching QA members để đảm bảo standards được tuân thủ</li>
-              <li>Xây dựng chiến lược tăng productivity và review processes</li>
+              <li>Thiết kế và cải thiện quy trình kiểm thử; training, coaching QA members</li>
+              <li>Xây dựng chiến lược tăng năng suất và cải tiến quy trình review</li>
             </ul>
           </div>
 
@@ -317,47 +352,46 @@
         <!-- Skills: Automation -->
         <section id="skills">
           <h2><span class="icon">⚙️</span> Automation Tools</h2>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>Karate</span><span>95%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:95%"></div></div>
-          </div>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>Playwright</span><span>85%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:85%"></div></div>
-          </div>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>Serenity + Cucumber</span><span>85%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:85%"></div></div>
-          </div>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>Postman / SoapUI</span><span>85%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:85%"></div></div>
-          </div>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>Jenkins / GitLab CI</span><span>80%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:80%"></div></div>
-          </div>
+          <ul class="skill-list">
+            <li>Karate / RestAssured</li>
+            <li>Playwright</li>
+            <li>Selenium WebDriver</li>
+            <li>Serenity + Cucumber</li>
+            <li>TestNG / JUnit</li>
+            <li>Postman / SoapUI</li>
+          </ul>
+        </section>
+
+        <!-- Performance Testing -->
+        <section>
+          <h2><span class="icon">📈</span> Performance Testing</h2>
+          <ul class="skill-list">
+            <li>JMeter</li>
+            <li>Load / Peak / Stress / Soak</li>
+            <li>Argo</li>
+          </ul>
         </section>
 
         <!-- Skills: Languages -->
         <section>
           <h2><span class="icon">💻</span> Programming</h2>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>Java</span><span>90%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:90%"></div></div>
-          </div>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>JavaScript</span><span>80%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:80%"></div></div>
-          </div>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>TypeScript</span><span>75%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:75%"></div></div>
-          </div>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>C# / .NET</span><span>65%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:65%"></div></div>
-          </div>
+          <ul class="skill-list">
+            <li>Java</li>
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+          </ul>
+        </section>
+
+        <!-- CI/CD -->
+        <section>
+          <h2><span class="icon">🔧</span> CI/CD &amp; DevOps</h2>
+          <ul class="skill-list">
+            <li>GitLab CI</li>
+            <li>Jenkins</li>
+            <li>Docker</li>
+            <li>Git</li>
+          </ul>
         </section>
 
         <!-- Databases -->
@@ -367,50 +401,24 @@
             <span class="db-tag">MySQL</span>
             <span class="db-tag">PostgreSQL</span>
             <span class="db-tag">MongoDB</span>
-            <span class="db-tag">SQLite</span>
           </div>
         </section>
 
         <!-- Methodologies -->
         <section>
           <h2><span class="icon">📐</span> Methodologies</h2>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>Page Object Model</span><span>95%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:95%"></div></div>
-          </div>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>BDD</span><span>90%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:90%"></div></div>
-          </div>
-          <div class="skill-bar-wrap">
-            <div class="skill-bar-label"><span>Agile / Scrum</span><span>85%</span></div>
-            <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:85%"></div></div>
-          </div>
+          <ul class="skill-list">
+            <li>Page Object Model</li>
+            <li>BDD</li>
+            <li>Agile / Scrum</li>
+          </ul>
         </section>
 
         <!-- AI Profile -->
         <section id="ai">
           <h2><span class="icon">🤖</span> AI Profile</h2>
-          <div class="ai-grid">
-            <div class="ai-card">
-              <div class="ai-num">~30%</div>
-              <div class="ai-label">Productivity tăng</div>
-            </div>
-            <div class="ai-card">
-              <div class="ai-num">~60%</div>
-              <div class="ai-label">Thời gian tra cứu giảm</div>
-            </div>
-            <div class="ai-card">
-              <div class="ai-num">~60%</div>
-              <div class="ai-label">Compliance check giảm</div>
-            </div>
-            <div class="ai-card">
-              <div class="ai-num">~50%</div>
-              <div class="ai-label">Re-work errors giảm</div>
-            </div>
-          </div>
-          <ul class="skill-list" style="margin-top:14px">
-            <li>GitHub Copilot & AI Agents</li>
+          <ul class="skill-list">
+            <li>AI &amp; AI Agents trong quy trình kiểm thử</li>
             <li>AI/LLM System Testing & Validation</li>
             <li>Jira ↔ Confluence cross-system integration</li>
             <li>Automated compliance checking</li>
@@ -449,7 +457,7 @@
 </main>
 
 <footer>
-  <p>© 2026 Arthur Nguyen · arthursnv68@gmail.com · 0986 389 267</p>
+  <p>© 2026 Anh Nguyen · arthursnv68@gmail.com · 0986 389 267</p>
 </footer>
 
 <script>
